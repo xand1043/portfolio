@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexandre Paulo | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+    <!-- main -->
+    <main id="home">
+        <!-- cabeçalho principal -->
+        <section class="hero">
+            <img src="perfil-Xand.png" alt="" class="profile-img">
+            <div>
+                <h1>Alexandre Paulo</h1>
+                <p>Xand</p>
+                <p> Fluente em espanhol | programador iniciante PHP - React <br>
+                    Ano do 2º Ano do ensino medio na Escola Ilda Vieira Vilela
+                </p>
+            </div>
+        </section>
+
+        <!-- sobre  -->
+        <section id="sobre" class="about-section">
+            <div class="container">
+                <h2>Sobre mim</h2>
+                <p>
+                    Estudante do segundo do segundo ano do ensino medio e programador iniciante e fluente em espanhol
+                </p>
+            </div>
+        </section>
+
+        <!-- projetos -->
+        <section id="projetos" class="projects-section">
+            <h2>Meus projetos</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="profile-project.png" alt="Capa do projeto 1">
+                    <h3>Portifolio</h3>
+                    <p>Portifolio do usuario</p>
+                    <a href="https://github.com/xand1043/React/tree/639ddb7ceb3b72dd2a4276fd11c69dbfb4786430/Aula6_nodeJS"
+                        target="_blank">Ver projeto</a>>
+                </div>
+
+                <div class="project-card">
+                    <img src="portifolio.png" alt="Capa do projeto 1">
+                    <h3>Profile Card</h3>
+                    <p>perfil do usuario</p>
+                    <a href="#" target="_blank">Ver projeto</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- contato -->
+        <section id="contato" class="contact-section">
+            <h2>Contato</h2>
+            <from id="contact-form">
+                <!-- nome -->
+                <div class="form-group">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" placeholder="Seu nome" required>
+                </div>
+                <!-- mensagem -->
+                <div class="form-group">
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" placeholder="Sua mensagem"></textarea>
+                </div>
+                <button type="submit">Enviar para o WhatsApp</button>
+
+            </from>
+        </section>
+
+    </main>
+    <!-- integração com whatsapp -->
+    <script>
+        const form = document.getElementById('contact-form');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            // fazer o restante depois
+        })
+
+    </script>
+
+</body>
+
+</html>
